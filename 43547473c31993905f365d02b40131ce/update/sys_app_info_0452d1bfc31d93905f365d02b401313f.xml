@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_info">
+    <sys_app_info action="INSERT_OR_UPDATE">
+        <properties>{"generated_using_ba":"true"}</properties>
+        <sys_class_name>sys_app_info</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:18:46</sys_created_on>
+        <sys_id>0452d1bfc31d93905f365d02b401313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_update_name>sys_app_info_0452d1bfc31d93905f365d02b401313f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:18:46</sys_updated_on>
+    </sys_app_info>
+</record_update>

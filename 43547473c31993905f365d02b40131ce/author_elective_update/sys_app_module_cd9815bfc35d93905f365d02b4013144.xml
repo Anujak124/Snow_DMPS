@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="DMPS">d85e0db3c31d93905f365d02b401314a</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>List</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>task</name>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query>now/platform/list/task/default-view/params/module/cd9815bfc35d93905f365d02b4013144</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route display_value="List">a99d9a43fffcf2102fdcffffffffff31</route>
+        <screen display_value="List">b6254dcaff85b2502fdcffffffffff90</screen>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cd9815bfc35d93905f365d02b4013144</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>List</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_update_name>sys_app_module_cd9815bfc35d93905f365d02b4013144</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <timeline_page/>
+        <title>List</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="DMPS">43547473c31993905f365d02b40131ce</application>
+        <file_path/>
+        <instance_id>e67e6ef2db0a39504162684e13961994</instance_id>
+        <instance_name>dev194783</instance_name>
+        <merge_base/>
+        <name>sys_app_module_cd9815bfc35d93905f365d02b4013144</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="DMPS">d85e0db3c31d93905f365d02b401314a</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>DIRECT</link_type><map_page/><mobile_title>List</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>task</name><order>100</order><override_menu_roles>false</override_menu_roles><query>now/platform/list/task/default-view/params/module/cd9815bfc35d93905f365d02b4013144</query><report/><require_confirmation>true</require_confirmation><roles/><route display_value="List">a99d9a43fffcf2102fdcffffffffff31</route><screen display_value="List">b6254dcaff85b2502fdcffffffffff90</screen><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-28 10:46:37</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>cd9815bfc35d93905f365d02b4013144</sys_id><sys_mod_count>1</sys_mod_count><sys_name>List</sys_name><sys_overrides/><sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package><sys_policy/><sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope><sys_update_name>sys_app_module_cd9815bfc35d93905f365d02b4013144</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-28 10:46:41</sys_updated_on><timeline_page/><title>List</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-2049798841</payload_hash>
+        <record_name>List</record_name>
+        <reverted_from/>
+        <source>8c52d1bfc31d93905f365d02b401316f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:41</sys_created_on>
+        <sys_id>f0b899ffc35d93905f365d02b4013172</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2bc4275670000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:41</sys_updated_on>
+        <type>Module</type>
+        <update_guid>b0b899ffda5d939070674b5917766571</update_guid>
+        <update_guid_history>b0b899ffda5d939070674b5917766571:-2049798841,bfa8ddbff15d93906dd5f2505ab91af4:-1446099925</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="List">09c89dffc35d93905f365d02b4013174</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:46:59</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>1b70af3210ad435c92fdab01f3f39e09</sys_id>
+        <sys_metadata>cd9815bfc35d93905f365d02b4013144</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>List</sys_name>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_scope_delete display_value="">6729dfb4fad04b89b255e622a813ecb9</sys_scope_delete>
+        <sys_update_name>sys_app_module_cd9815bfc35d93905f365d02b4013144</sys_update_name>
+        <sys_update_version display_value="sys_app_module_cd9815bfc35d93905f365d02b4013144">f0b899ffc35d93905f365d02b4013172</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:46:59</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Configuration Management (CMDB)" source="com.snc.cmdb">8070923c9d52321055903da570aff09c</dependency>
+        <min_version>1.1</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:02:02</sys_created_on>
+        <sys_id>b27e49f3c31d93905f365d02b40131d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:02:02</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

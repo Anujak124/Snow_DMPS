@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1fddcd33c31d93905f365d02b401313e" extends="cmdb_ci" label="AI Devices" max_length="40" name="x_1716475_dmps_ai_devices" type="collection">
+        <element attributes="omit_sys_original=true,serializer=com.glide.script.PriceXMLSerializer" label="New Price" max_length="20" name="u_price_2" type="price"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Device Category" max_length="40" name="device_category" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Safety Drone" sequence="0" value="safety drone"/>
+                <element inactive_on_update="false" label="AR Devices" sequence="1" value="ar devices"/>
+            </choice>
+        </element>
+    </element>
+</database>

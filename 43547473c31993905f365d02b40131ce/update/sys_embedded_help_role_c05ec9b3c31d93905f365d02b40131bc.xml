@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1716475_dmps.ai_devices_user" name="x_1716475_dmps.ai_devices_user">b74ec9b3c31d93905f365d02b40131b3</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 10:01:18</sys_created_on>
+        <sys_id>c05ec9b3c31d93905f365d02b40131bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b74ec9b3c31d93905f365d02b40131b3</sys_name>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_update_name>sys_embedded_help_role_c05ec9b3c31d93905f365d02b40131bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 10:01:18</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

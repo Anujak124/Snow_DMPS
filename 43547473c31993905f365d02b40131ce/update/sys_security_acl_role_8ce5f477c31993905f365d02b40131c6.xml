@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 08:14:32</sys_created_on>
+        <sys_id>8ce5f477c31993905f365d02b40131c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1716475_dmps_device_request.x_1716475_dmps.delivery_management</sys_name>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_security_acl display_value="x_1716475_dmps_device_request">c8e5f477c31993905f365d02b40131a9</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_8ce5f477c31993905f365d02b40131c6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 08:14:32</sys_updated_on>
+        <sys_user_role display_value="x_1716475_dmps.delivery_management" name="x_1716475_dmps.delivery_management">4b54b473c31993905f365d02b401312b</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
