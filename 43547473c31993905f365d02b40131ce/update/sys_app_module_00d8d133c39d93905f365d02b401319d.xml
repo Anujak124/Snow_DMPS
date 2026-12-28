@@ -9,12 +9,12 @@
         <homepage/>
         <image/>
         <karuna_route/>
-        <link_type>DIRECT</link_type>
+        <link_type>LIST</link_type>
         <map_page/>
         <mobile_title>Device Request</mobile_title>
         <mobile_view_name>Mobile</mobile_view_name>
         <name>x_1716475_dmps_device_request</name>
-        <order>100</order>
+        <order>200</order>
         <override_menu_roles>false</override_menu_roles>
         <query>now/platform/list/x_1716475_dmps_device_request/default-view/params/module/00d8d133c39d93905f365d02b401319d</query>
         <report/>
