@@ -5,7 +5,7 @@
         <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
-        <choice>0</choice>
+        <choice/>
         <choice_field/>
         <choice_table/>
         <column_label>Quantity</column_label>
@@ -27,7 +27,7 @@
         <formula/>
         <function_definition/>
         <function_field>false</function_field>
-        <internal_type display_value="String">string</internal_type>
+        <internal_type display_value="Integer">integer</internal_type>
         <mandatory>false</mandatory>
         <max_length>40</max_length>
         <name>x_1716475_dmps_device_request</name>
@@ -54,7 +54,7 @@
         <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
         <sys_update_name>sys_dictionary_x_1716475_dmps_device_request_qty</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-28 10:36:05</sys_updated_on>
+        <sys_updated_on>2026-12-29 10:17:33</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

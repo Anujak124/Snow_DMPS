@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b1d5f077c31993905f365d02b4013116" extends="task" label="Device Request" max_length="40" name="x_1716475_dmps_device_request" type="collection">
-        <element attributes="encode_utf8=false" label="Requester Name" max_length="32" name="requester_name" reference="sys_user" type="reference"/>
-        <element attributes="edge_encryption_enabled=true" label="Quantity" max_length="40" name="qty" type="string"/>
+        <element attributes="encode_utf8=false" label="Requester Name" mandatory="true" max_length="32" name="requester_name" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Quantity" max_length="40" name="qty" type="integer"/>
         <element attributes="edge_encryption_enabled=true" label="Model" max_length="40" name="model" read_only="true" read_only_option="instance_configured" type="string"/>
         <element attributes="edge_encryption_enabled=true" label="Device Description" max_length="40" name="device_description" read_only="true" read_only_option="instance_configured" type="string"/>
-        <element attributes="encode_utf8=false" label="Device Name" max_length="32" name="device_name" reference="x_1716475_dmps_ai_devices" type="reference"/>
+        <element attributes="encode_utf8=false" label="Device Name" mandatory="true" max_length="32" name="device_name" reference="x_1716475_dmps_ai_devices" type="reference"/>
         <element attributes="edge_encryption_enabled=true" label="Warranty Expiration" max_length="40" name="warranty_expiration" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element attributes="omit_sys_original=true,serializer=com.glide.script.PriceXMLSerializer" label="Price" max_length="20" name="price" type="price"/>
         <element attributes="edge_encryption_enabled=true" label="Delivery Date" max_length="40" name="delivery_date" type="glide_date"/>
     </element>
 </database>

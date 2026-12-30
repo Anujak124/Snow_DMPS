@@ -20,13 +20,13 @@
             <sys_created_on>2026-12-28 11:01:35</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>071c55fbc39d93905f365d02b4013143</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_id>171c55fbc39d93905f365d02b401314a</sys_id>
+            <sys_mod_count>1</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1716475_dmps_device_request" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">831c55fbc39d93905f365d02b401312e</sys_ui_form>
-            <sys_ui_section caption="Delivery Details" display_value="Delivery Details" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">8f1c55fbc39d93905f365d02b401311b</sys_ui_section>
+            <sys_ui_section caption="Device Details" display_value="Device Details" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">0f1c55fbc39d93905f365d02b401312b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-28 11:01:35</sys_updated_on>
+            <sys_updated_on>2026-12-29 10:00:06</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>2</position>
@@ -34,13 +34,13 @@
             <sys_created_on>2026-12-28 11:01:35</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>171c55fbc39d93905f365d02b401314a</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_id>071c55fbc39d93905f365d02b4013143</sys_id>
+            <sys_mod_count>1</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1716475_dmps_device_request" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">831c55fbc39d93905f365d02b401312e</sys_ui_form>
-            <sys_ui_section caption="Device Details" display_value="Device Details" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">0f1c55fbc39d93905f365d02b401312b</sys_ui_section>
+            <sys_ui_section caption="Delivery Details" display_value="Delivery Details" name="x_1716475_dmps_device_request" sys_domain="global" view="Default view">8f1c55fbc39d93905f365d02b401311b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-28 11:01:35</sys_updated_on>
+            <sys_updated_on>2026-12-29 10:00:06</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1716475_dmps_device_request</name>

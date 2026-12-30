@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>device_name</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Show Device/Delivery Sections</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+   if(newValue!==''){
+	g_form.setSectionDisplay('device_details',true);
+    g_form.setSectionDisplay('delivery_details',true);
+	g_form.getReference('device_name', getDeviceDetails);
+   }
+}
+
+function getDeviceDetails(details) {
+	g_form.setValue('model', details.model_number);
+	g_form.setValue('warranty_expiration', details.warranty_expiration);
+    g_form.setValue('device_description',details.short_description);
+	g_form.setValue('price',details.u_price_2);
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 10:29:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7aed1a44c3ed57905f365d02b401311b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Show Device/Delivery Sections</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="DMPS" source="x_1716475_dmps">43547473c31993905f365d02b40131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="DMPS">43547473c31993905f365d02b40131ce</sys_scope>
+        <sys_update_name>sys_script_client_7aed1a44c3ed57905f365d02b401311b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 11:03:12</sys_updated_on>
+        <table>x_1716475_dmps_device_request</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
